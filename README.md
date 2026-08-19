@@ -14,6 +14,7 @@ I'm a **Telecommunications Engineer** currently diving deep into **Data Science 
 - 🔭 Working on: **Academic & personal projects in exploratory data analysis, statistics, and machine learning**
 - 🌍 Languages: **Spanish (Native), English** | **Python, SQL**
 - ⚡ Fun facts: **Avid runner 🏃‍♂️ and passionate traveler ✈️**
+
 ---
 
 ## My Skills 🧠
@@ -30,9 +31,9 @@ I'm a **Telecommunications Engineer** currently diving deep into **Data Science 
 ![Engineering](https://img.shields.io/badge/-Telecom%20Engineering-007ACC?style=flat-square)
 
 ### Documentation & Tools
+![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ---
 
@@ -42,17 +43,15 @@ I'm a **Telecommunications Engineer** currently diving deep into **Data Science 
 
 A repository of coursework, exploratory data analyses (EDA), and beginner-to-intermediate machine learning pipelines developed during my postgraduate specialization in Data Science & AI.
 
-- **Tech Stack:** Python, Pandas, NumPy, Jupyter Notebooks, LaTeX
-- **GitHub:** [https://github.com/samuelmgonzalezc](https://github.com/samuelmgonzalezc)
-
----
+- **Tech Stack:** Python, Pandas, NumPy, Jupyter Notebooks
+<!-- - **GitHub:** [https://github.com/samuelmgonzalezc](https://github.com/samuelmgonzalezc) -->
 
 ### 📶 Telecom Data Exploratory Analysis
 
 A project focused on practicing data manipulation, cleaning, and visualization using real or simulated dataset challenges from telecom/network contexts.
 
 - **Tech Stack:** Python, Pandas, Matplotlib / Seaborn
-- **GitHub:** [https://github.com/samuelmgonzalezc](https://github.com/samuelmgonzalezc)
+<!-- - **GitHub:** [https://github.com/samuelmgonzalezc](https://github.com/samuelmgonzalezc) -->
 
 <!--
 ### [Project 1 Title](project_1_link)
@@ -66,5 +65,5 @@ A project focused on practicing data manipulation, cleaning, and visualization u
 
 ## Get in Touch 📬
 
-- **GitHub:** [samuelmgonzalezc](https://github.com/samuelmgonzalezc)
-- **[LinkedIn]**([your_linkedin_profile_link](https://www.linkedin.com/in/samuelmgonzalezc/))
+- 💼 **LinkedIn:** [Samuel González](https://www.linkedin.com/in/tu-usuario-linkedin)
+- 🐙 **GitHub:** [samuelmgonzalezc](https://github.com/samuelmgonzalezc)
