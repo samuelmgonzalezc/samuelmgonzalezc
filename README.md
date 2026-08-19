@@ -19,7 +19,7 @@ I'm a **Telecommunications Engineer** currently diving deep into **Data Science 
 
 ## My Skills 🧠
 
-### Programming & Data Analysis (In Progress / Learning)
+### Programming & Data Analysis
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -65,5 +65,5 @@ A project focused on practicing data manipulation, cleaning, and visualization u
 
 ## Get in Touch 📬
 
-- 💼 **LinkedIn:** [Samuel González](https://www.linkedin.com/in/tu-usuario-linkedin)
+- 💼 **LinkedIn:** [Samuel González](https://www.linkedin.com/in/samuelmgonzalezc)
 - 🐙 **GitHub:** [samuelmgonzalezc](https://github.com/samuelmgonzalezc)
